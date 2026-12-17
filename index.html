@@ -497,19 +497,16 @@
                 });
 
                 currentUserRole = activeTab.getAttribute('data-auth-role');
-                loginPasscode.value = '';
                 if (currentUserRole === 'officer') {
                     loginIdLabel.textContent = 'رقم الشارة العسكرية أو البريد الرسمي للضابط';
                     loginIdentifier.type = 'text';
                     loginIdentifier.placeholder = 'badge.4819@precinct04.gov';
-                    loginIdentifier.value = '';
                     loginPassLabel.textContent = 'رمز المصادقة الخاص بالضباط';
                     loginPasscode.placeholder = 'أدخل رمز الضابط المعتمد';
                 } else {
                     loginIdLabel.textContent = 'البريد الإلكتروني للمواطن';
                     loginIdentifier.type = 'email';
-                    loginIdentifier.placeholder = 'name@example.com';
-                    loginIdentifier.value = '';
+                    loginIdentifier.placeholder = 'name@example.com
                     loginPassLabel.textContent = 'كلمة السر';
                     loginPasscode.placeholder = '••••••••';
                 }
